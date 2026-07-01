@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyGba.Core/MyGba.Core.csproj" />
+    <Project Path="src/MyGba.Infrastructure.IO/MyGba.Infrastructure.IO.csproj" />
+    <Project Path="src/MyGba.Infrastructure.Sdl/MyGba.Infrastructure.Sdl.csproj" />
+    <Project Path="src/MyGba.Windows/MyGba.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MyGba.Core.Tests/MyGba.Core.Tests.csproj" />
+  </Folder>
+</Solution>

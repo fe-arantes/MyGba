@@ -1,0 +1,25 @@
+<Window x:Class="MyGba.Windows.Input.InputMappingWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mapeamento de teclas" Height="420" Width="360"
+        WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="16">
+        <TextBlock Text="Clique em &quot;Alterar&quot; e pressione a tecla desejada." TextWrapping="Wrap" Margin="0,0,0,12" />
+        <ItemsControl x:Name="RowsControl">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Grid Margin="0,4">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="80" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="80" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="{Binding ButtonName}" VerticalAlignment="Center" />
+                        <TextBlock Grid.Column="1" Text="{Binding KeyName}" VerticalAlignment="Center" />
+                        <Button Grid.Column="2" Content="Alterar" Tag="{Binding Button}" Click="Rebind_Click" />
+                    </Grid>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+    </StackPanel>
+</Window>
